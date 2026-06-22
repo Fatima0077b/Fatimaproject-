@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Design</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#7c3aed);
+    overflow:hidden;
+}
+
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(100px);
+}
+
+body::before{
+    width:350px;
+    height:350px;
+    background:#38bdf8;
+    top:-100px;
+    left:-100px;
+}
+
+body::after{
+    width:350px;
+    height:350px;
+    background:#a855f7;
+    bottom:-100px;
+    right:-100px;
+}
+
+.card{
+    position:relative;
+    z-index:10;
+    width:90%;
+    max-width:700px;
+    padding:50px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.15);
+    text-align:center;
+    color:white;
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    margin:0 auto 25px;
+    border-radius:50%;
+    background:linear-gradient(45deg,#38bdf8,#a855f7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:38px;
+    font-weight:bold;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+p{
+    opacity:.85;
+    line-height:1.7;
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.primary{
+    background:white;
+    color:#4f46e5;
+}
+
+.secondary{
+    background:transparent;
+    color:white;
+    border:1px solid rgba(255,255,255,.3);
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.footer{
+    margin-top:30px;
+    opacity:.6;
+    font-size:.9rem;
+}
+
+@media(max-width:600px){
+    h1{
+        font-size:2.2rem;
+    }
+
+    .card{
+        padding:35px 25px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="logo">✦</div>
+
+    <h1>Мой Сайт</h1>
+
+    <p>
+        Современный HTML-шаблон с красивым градиентом,
+        эффектом стекла, адаптивным дизайном и плавными
+        анимациями. Подходит для GitHub Pages.
+    </p>
+
+    <div class="buttons">
+        <button class="btn primary" onclick="showMessage()">
+            Открыть
+        </button>
+
+        <button class="btn secondary">
+            Подробнее
+        </button>
+    </div>
+
+    <div class="footer">
+        © 2026 • Premium Landing Page
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    alert("Добро пожаловать на сайт!");
+}
+</script>
+
+</body>
+</html>
